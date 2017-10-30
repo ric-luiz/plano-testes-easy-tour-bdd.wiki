@@ -11,9 +11,9 @@
 # Dois métodos principais da API
 https://github.com/Yuri-Jordan/easy_tour_parceiros_docker/blob/master/easyTourAPI/tests/Feature/ParceiroApiTest.php
 
-### Método POST Http para cadastro de parceiros
-#### cadastro de parceiros
+### Método Http para cadastro e listagem de parceiros
 
+#### cadastro de parceiros
 ```
 historia de usuário
 GIVEN requisição post realizada com sucesso para cadastrar parceiros
