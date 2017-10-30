@@ -36,19 +36,29 @@ Cenário
 1 - Ter instalado o docker
 2 - deve estar com a api rodando na maquina local
 ```
-
-### Método GET Http para busca de parceiros
-| Entrada   |               Condição             |    Entrada válida               |         Entrada inválida        |
-|-----------|------------------------------------|----------------------------------|----------------------------------|
-| GET request| Body do response deve conter Json com parceiros |Método: GET - Rota: api/parceiros |Método: GET - Rota: api/parceiros/{id de parceiro não existente } |
-### Casos de teste
-#### 1° Caso
-```php
-getHttp_deve_listar_parceiros(Get api/parceiros) return Json(parceiros);
+#### Buscar Parceiros Cadastrados
 ```
-#### 2° Caso
-```php
-parceiro_deve_pertencer_a_uma_categoria(Get api/parceiros) return Json(parceiros[x]->categoria_parceiro_id != null);
+Historia de Usuário
+GIVEN requisição get realizada com sucesso para listar parceiros
+WHEN retorno da requisição não é vazio
+THEN retorne lista de parceiros
+
+Cenário
+1 - Ter instalado o docker
+2 - deve estar com a api rodando na maquina local
+```
+
+#### Listagem por categoria de parceiro
+```
+Historia de Usuário
+GIVEN requisição get realizada com sucesso para listar parceiros
+AND passado parâmetro identificador da categoria do parceiro
+WHEN retorno da requisição não é vazio
+THEN retorne lista de parceiros da categoria
+
+Cenário
+1 - Ter instalado o docker
+2 - deve estar com a api rodando na maquina local
 ```
 
 # Métodos internos dos métodos principais da API
