@@ -17,11 +17,12 @@ https://github.com/Yuri-Jordan/easy_tour_parceiros_docker/blob/master/easyTourAP
 ### Casos de teste
 #### 1° Caso
 ```php
-cadastrar_parceiro_com_PostHttp(Post formParceiro) return parceirosCadastrado;
+GIVEN( cadastrar_parceiro_com_PostHttp(Post formParceiro) ).WHEN( !isEmpty(retorno) ).THEN( return parceirosCadastrado )
 ```
 #### 2° Caso
 ```php
-nao_pode_cadastrar_parceiros_antes_de_cadastrar_categoria(Post formParceiroSemAtributoCategoriaParceiro) return statusHttp(500);
+GIVEN( nao_pode_cadastrar_parceiros_antes_de_cadastrar_categoria(Post formParceiroSemAtributoCategoriaParceiro) ).WHEN( isEmpty(retorno) ).THEN( return statusHttp(500) )
+
 ```
 
 ### Método GET Http para busca de parceiros
