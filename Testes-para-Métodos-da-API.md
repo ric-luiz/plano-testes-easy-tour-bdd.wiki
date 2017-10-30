@@ -61,37 +61,6 @@ Cenário
 2 - deve estar com a api rodando na maquina local
 ```
 
-# Métodos internos dos métodos principais da API
-https://github.com/Yuri-Jordan/easy_tour_parceiros_docker/blob/master/easyTourAPI/tests/Unit/ParceiroApiMetodosInternosTest.php
-
-### Método criarParceiros() interno ao POST Http da API
-| Entrada   |               Condição             |    Entrada válida               |         Entrada inválida        |
-|-----------|------------------------------------|----------------------------------|----------------------------------|
-| Objeto Request| Atributos do Request devem ter o mínimo de informações necessárias ao cadastro |Atributos: Latitude, Longitude, Categoria de Parceiro e Nome |Atributos: Categoria de Parceiro == vazio |
-### Casos de teste
-#### 1° Caso
-```php
-verificar_cadastro_parceiro(Request $request) return Json($request);
-```
-#### 2° Caso
-```php
-parceiro_nao_pode_ser_cadastrado_sem_categoria(Request $request->categoria_pareiro_id == null) throw Illuminate\Database\QueryException;
-```
-
-### Método buscarParceiros() interno ao GET Http da API
-| Entrada   |               Condição             |    Entrada válida               |         Entrada inválida        |
-|-----------|------------------------------------|----------------------------------|----------------------------------|
-| Método GET para rota api/parceiros>controller>buscarParceiros()|  |||
-### Casos de teste
-#### 1° Caso
-```php
-verificar_parceiros_retornados(criarParceiros(10)) return Json->size() == 10;
-```
-#### 2° Caso
-```php
-parceiro_deve_pertencer_a_uma_categoria(buscarParceiros(x)) return Json(parceiro->categoria_parceiro_id == x);
-```
-
 # Como executar os testes
 
 1. Clone este repositório
