@@ -13,42 +13,33 @@ https://github.com/Yuri-Jordan/easy_tour_parceiros_docker/blob/master/easyTourAP
 
 ### Método Http para cadastro e listagem de parceiros
 
-#### cadastro de parceiros
+#### Cenário: cadastro de parceiros
 ```
 historia de usuário
 GIVEN requisição post realizada com sucesso para cadastrar parceiros
 WHEN retorno da requisição não é vazio
 THEN retorne parceiros cadastrado
 
-Cenário
-1 - Ter instalado o docker
-2 - deve estar com a api rodando na maquina local
 ```
 
-#### não cadastrar parceiro sem uma categoria
+#### Cenário: não cadastrar parceiro sem uma categoria
 ```
 Historia de Usuário
 GIVEN requisição post realizada com sucesso para cadastrar parceiros
 WHEN retorno da requisição é vazio
 THEN retorne erro 500
 
-Cenário
-1 - Ter instalado o docker
-2 - deve estar com a api rodando na maquina local
 ```
-#### Buscar Parceiros Cadastrados
+#### Cenário: Buscar Parceiros Cadastrados
 ```
 Historia de Usuário
 GIVEN requisição get realizada com sucesso para listar parceiros
 WHEN retorno da requisição não é vazio
 THEN retorne lista de parceiros
 
-Cenário
-1 - Ter instalado o docker
-2 - deve estar com a api rodando na maquina local
 ```
 
-#### Listagem por categoria de parceiro
+#### Cenário: Listagem por categoria de parceiro
 ```
 Historia de Usuário
 GIVEN requisição get realizada com sucesso para listar parceiros
@@ -56,9 +47,6 @@ AND passado parâmetro identificador da categoria do parceiro
 WHEN retorno da requisição não é vazio
 THEN retorne lista de parceiros da categoria
 
-Cenário
-1 - Ter instalado o docker
-2 - deve estar com a api rodando na maquina local
 ```
 
 # Como executar os testes
