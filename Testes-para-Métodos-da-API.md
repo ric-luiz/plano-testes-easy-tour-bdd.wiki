@@ -11,19 +11,27 @@
 # Dois métodos principais da API
 https://github.com/Yuri-Jordan/easy_tour_parceiros_docker/blob/master/easyTourAPI/tests/Feature/ParceiroApiTest.php
 ### Método POST Http para cadastro de parceiros
-| Entrada   |               Condição             |    Entrada válida               |         Entrada inválida         |
-|-----------|------------------------------------|----------------------------------|----------------------------------|
-| POST request| Body da req com o mínimo de informações necessárias ao cadastro |Body com latitude,longitude, categoria de parceiros e nome |body da req sem categoria de parceiros |
-### Casos de teste
-#### 1° Caso
-```php
-GIVEN( cadastrar_parceiro_com_PostHttp(Post formParceiro) ).WHEN( !isEmpty(retorno) ).THEN( return parceirosCadastrado )
-```
-#### 2° Caso
-```php
-GIVEN( nao_pode_cadastrar_parceiros_antes_de_cadastrar_categoria(Post formParceiroSemAtributoCategoriaParceiro) ).WHEN( isEmpty(retorno) ).THEN( return statusHttp(500) )
+#### cadastro de parceiros
+
+historia de usuário
+GIVEN requisição post realizada com sucesso para cadastrar parceiros
+WHEN retorno da requisição não é vazio
+THEN retorne parceiros cadastrado
+
+Cenário
+1 - Ter instalado o docker
+2 - deve estar com a api rodando na maquina local
 
 ```
+#### não cadastrar parceiro sem uma categoria
+Historia de Usuário
+GIVEN requisição post realizada com sucesso para cadastrar parceiros
+WHEN retorno da requisição é vazio
+THEN retorne erro 500
+
+Cenário
+1 - Ter instalado o docker
+2 - deve estar com a api rodando na maquina local
 
 ### Método GET Http para busca de parceiros
 | Entrada   |               Condição             |    Entrada válida               |         Entrada inválida        |
