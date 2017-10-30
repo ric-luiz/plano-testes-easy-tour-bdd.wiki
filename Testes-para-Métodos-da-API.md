@@ -1,11 +1,11 @@
 
 # Objetivo
-- Projetar testes para os dois principais métodos, e os métodos internos desses principais, da API deste projeto.
+- Projetar testes para os dois principais métodos da API deste projeto.
 
 # Plano de teste
    - equipe ( [Hugo Pablo](https://github.com/Dextter), [Juscelino Messias](https://github.com/LinusWeb), [Ricardo Luiz](https://github.com/ric-luiz), [Thomas Nogueira](https://github.com/Thomas-Nogueira), [Yuri Jordan](https://github.com/Yuri-Jordan))
       - [Composer](https://getcomposer.org/download/) versão 1.5.2 , Editor de Texto [Atom](https://atom.io/) 1.21.1, SO Windows 10 Education.
-      - plano de testes(dois métodos principais, e dois métodos internos da API)
+      - plano de testes seguindo o modelo BDD
       - como executar os testes
 
 # Dois métodos principais da API
@@ -51,7 +51,7 @@ THEN retorne lista de parceiros da categoria
 
 # Como executar os testes
 
-1. Clone este repositório
+1. Clone o [repositório](https://github.com/Yuri-Jordan/easy_tour_parceiros_docker)
 
 2. Instale na sua máquina o gerenciador de dependências [Composer](https://getcomposer.org/download/)
 
