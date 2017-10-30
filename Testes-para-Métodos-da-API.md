@@ -23,9 +23,10 @@ THEN retorne parceiros cadastrado
 Cenário
 1 - Ter instalado o docker
 2 - deve estar com a api rodando na maquina local
-
 ```
+
 #### não cadastrar parceiro sem uma categoria
+```
 Historia de Usuário
 GIVEN requisição post realizada com sucesso para cadastrar parceiros
 WHEN retorno da requisição é vazio
@@ -34,6 +35,7 @@ THEN retorne erro 500
 Cenário
 1 - Ter instalado o docker
 2 - deve estar com a api rodando na maquina local
+```
 
 ### Método GET Http para busca de parceiros
 | Entrada   |               Condição             |    Entrada válida               |         Entrada inválida        |
